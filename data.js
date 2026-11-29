@@ -142,3 +142,101 @@ window.NCA_DATA = {
   ],
   articlesPerPage: 8   // số bài hiện trước, còn lại bấm "Xem thêm"
 };
+
+/* ---------- Bản tiếng Anh của nội dung dự phòng ----------
+   Ghép vào từng mục theo đúng thứ tự ở trên. Khi trang chạy bản tiếng Anh, trường nào có ở đây sẽ thay trường tiếng Việt. */
+(function (d) {
+  var en = {
+    talk: {
+      title: 'AI in everyday life: the grey zones already here',
+      time: 'To be updated',
+      place: 'To be updated',
+      desc: 'Experts in cybersecurity, law, technology and media name the risks AI poses in everyday life.'
+    },
+    zones: [
+      { title: 'Real / Fake', alt: 'Two masks, one real and one wireframe',
+        desc: 'AI-generated images, voices and videos are increasingly hard to tell from the real thing.',
+        q: 'What makes you trust that a video is real?' },
+      { title: 'Identity', alt: 'A fingerprint',
+        desc: 'Faces and voices can be copied for impersonation, straight from what we post.',
+        q: 'Who holds your face and your voice?' },
+      { title: 'Data', alt: 'Blocks of data',
+        desc: 'Every prompt and every photo you give an AI can become someone else’s data.',
+        q: 'Did you read the terms before uploading photos to an AI app?' },
+      { title: 'Responsibility', alt: 'A balance scale',
+        desc: 'When AI gives the wrong advice, who is responsible is still unclear.',
+        q: 'Users, developers or platforms: who is responsible?' },
+      { title: 'Decisions', alt: 'A fork in the road',
+        desc: 'AI now helps score, hire and review applications in place of people.',
+        q: 'Which decisions would you never hand to a machine?' },
+      { title: 'Trust', alt: 'Two hands shaking',
+        desc: 'When real and fake blur, trust between people becomes the most fragile thing of all.',
+        q: 'How do we keep trusting each other in the AI world?' }
+    ],
+    speakers: [
+      { name: 'Speaker name', role: 'Title, organisation' },
+      { name: 'Speaker name', role: 'Title, organisation' },
+      { name: 'Speaker name', role: 'Title, organisation' },
+      { name: 'Speaker name', role: 'Title, organisation' }
+    ],
+    clips: [
+      { t: 'Full talk', type: 'Full', dur: 'Duration to be updated', zones: ['All six grey zones'],
+        d: 'The complete launch talk, from the opening remarks to the Q&A.' },
+      { t: 'Highlights', type: 'Highlights', dur: 'Duration to be updated', zones: ['Key moments'],
+        d: 'The talk’s key messages in a few minutes, easy to watch and share.' },
+      { t: 'Opening remarks', type: 'Remarks', dur: 'Duration to be updated', zones: ['Campaign goals'],
+        d: 'NCA opens the talk and explains why it launched the campaign and what Phase 1 aims to do.' },
+      { t: 'Panel: real, fake and identity', type: 'Panel', dur: 'Duration to be updated', zones: ['Real / Fake', 'Identity'],
+        d: 'Experts break down deepfakes and voice cloning, and how users can check for themselves.' },
+      { t: 'Panel: data and responsibility', type: 'Panel', dur: 'Duration to be updated', zones: ['Data', 'Responsibility'],
+        d: 'Where personal data goes when we use AI, and who is liable when AI causes harm.' },
+      { t: 'Q&A with the experts', type: 'Q&A', dur: 'Duration to be updated', zones: ['Decisions', 'Trust'],
+        d: 'Audience questions and speakers’ answers on decisions and trust in the AI world.' }
+    ],
+    photos: [
+      { cap: 'A speaker at the talk' },
+      { cap: 'Panel discussion with experts' },
+      { cap: 'Guests at the talk' },
+      { cap: 'Opening remarks' },
+      { cap: 'The panel session' },
+      { cap: 'Speakers and audience in conversation' }
+    ],
+    vtv: [
+      { title: 'AI can do it, but should we use it?' },
+      { title: 'When real and fake are hard to tell apart' },
+      { title: 'When AI takes part in decisions' },
+      { title: 'Data, images and identity' }
+    ],
+    deep: [
+      { title: 'AI and social trust', week: 'Week of 23–29 Nov 2026', guests: 'To be updated' },
+      { title: 'Staying secure when using AI in everyday life', week: 'Week of 30 Nov – 6 Dec 2026', guests: 'To be updated' }
+    ],
+    portals: [
+      { title: 'Special page: Keep Kindness in the AI World' },
+      { title: 'Right or wrong when using AI' }
+    ],
+    articles: [
+      { title: 'Spotting deepfake videos: signs anyone can check' },
+      { title: 'Your voice can be cloned from a short video' },
+      { title: 'What happens to the photo you send to an AI editing app?' },
+      { title: 'Building digital trust in the age of artificial intelligence' },
+      { title: 'When AI gives bad advice, how far are users protected?' },
+      { title: 'Letting AI screen job applications: faster, but fairer?' },
+      { title: 'Video calls from “relatives” and how to verify before sending money' },
+      { title: 'Protecting your image from AI face-swap tools' },
+      { title: 'Children and AI: what should parents talk about?' },
+      { title: 'Using chatbots at work: data you should not share' }
+    ]
+  };
+  d.talk.en = en.talk;
+  ['zones', 'vtv', 'deep', 'portals', 'articles'].forEach(function (k) {
+    (d[k] || []).forEach(function (x, i) {
+      if (en[k][i]) x.en = en[k][i];
+    });
+  });
+  ['speakers', 'clips', 'photos'].forEach(function (k) {
+    (d.talk[k] || []).forEach(function (x, i) {
+      if (en[k][i]) x.en = en[k][i];
+    });
+  });
+})(window.NCA_DATA);

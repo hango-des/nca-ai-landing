@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 211.43 211.43">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="6.69" y1="22.08" x2="218.08" y2="200.62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbe18a"/>
+      <stop offset=".21" stop-color="#fcbb45"/>
+      <stop offset=".38" stop-color="#f75274"/>
+      <stop offset=".52" stop-color="#d53692"/>
+      <stop offset=".74" stop-color="#8f39ce"/>
+      <stop offset="1" stop-color="#5b4fe9"/>
+    </linearGradient>
+  </defs>
+  <g id="Capa_1" data-name="Capa 1">
+    <g>
+      <circle class="cls-1" cx="105.72" cy="105.72" r="105.72"/>
+      <g>
+        <path class="cls-2" d="M138.53,65.72c-4.01,0-7.26,3.26-7.26,7.27s3.25,7.27,7.26,7.27,7.27-3.26,7.27-7.27S142.55,65.72,138.53,65.72Z"/>
+        <path class="cls-2" d="M106.23,75.04c-16.84,0-30.53,13.7-30.53,30.53s13.69,30.52,30.53,30.52,30.52-13.69,30.52-30.52S123.06,75.04,106.23,75.04ZM106.23,125.12c-10.79,0-19.56-8.77-19.56-19.55s8.77-19.55,19.56-19.55,19.55,8.77,19.55,19.55S117.01,125.12,106.23,125.12Z"/>
+        <path class="cls-2" d="M130.46,167.54h-49.49c-20.53,0-37.23-16.7-37.23-37.23v-49.49c0-20.53,16.7-37.23,37.23-37.23h49.49c20.53,0,37.23,16.7,37.23,37.23v49.49C167.69,150.84,150.99,167.54,130.46,167.54ZM80.97,55.25c-14.1,0-25.57,11.47-25.57,25.57v49.49c0,14.1,11.47,25.57,25.57,25.57h49.49c14.1,0,25.57-11.47,25.57-25.57v-49.49c0-14.1-11.47-25.57-25.57-25.57H80.97Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
