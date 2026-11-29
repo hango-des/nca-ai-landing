@@ -1,7 +1,8 @@
 /* =====================================================================
    DỮ LIỆU TRANG | Campaign Hub "Giữ điều tử tế trong thế giới AI"
    ---------------------------------------------------------------------
-   Cập nhật nội dung CHỈ trong file này, không cần sửa index.html.
+   Nội dung chính được quản lý trên Google Sheet (xem sheetId bên dưới).
+   File này là nội dung dự phòng khi không đọc được sheet.
 
    Trạng thái thẻ (status):
      'soon' : Sắp ra mắt. Hiện nhãn kèm ngày dự kiến (date), không bấm được.
@@ -12,6 +13,11 @@
      url:     'https://...' -> nguồn không cho nhúng (VTV Digital): mở link gốc
    ===================================================================== */
 window.NCA_DATA = {
+
+  /* ---------- Google Sheet quản lý nội dung ----------
+     Trang đọc nội dung từ sheet này. Sheet cần để quyền "Bất kỳ ai có đường liên kết đều có thể xem".
+     Phần bên dưới là nội dung dự phòng, dùng khi không đọc được sheet. Để trống sheetId để chỉ dùng file này. */
+  sheetId: '1FSRqb8pBXreoiwFvSTtU7KPBdlzN_vus_YS3HTNPPBQ',
 
   /* ---------- Liên kết chung ---------- */
   links: {
@@ -47,10 +53,10 @@ window.NCA_DATA = {
     { title: 'Trách nhiệm', img: 'assets/c4.webp', imgL: 'assets/c4-l.webp', alt: 'Cán cân',
       desc: 'Khi AI đưa ra lời khuyên sai, ai chịu trách nhiệm vẫn chưa được trả lời rõ ràng.',
       q: 'Người dùng, nhà phát triển hay nền tảng chịu trách nhiệm?', status: 'soon', date: '', url: '' },
-    { title: 'Quyết định',  img: 'assets/c5.webp', imgL: 'assets/c5-l.webp', alt: 'Ngã rẽ hai hướng', fade: 'b',
+    { title: 'Quyết định',  img: 'assets/c5.webp', imgL: 'assets/c5-l.webp', alt: 'Ngã rẽ hai hướng',
       desc: 'AI đang tham gia chấm điểm, tuyển dụng và xét duyệt hồ sơ thay con người.',
       q: 'Quyết định nào bạn không muốn giao cho máy?', status: 'soon', date: '', url: '' },
-    { title: 'Niềm tin',    img: 'assets/c6.webp', imgL: 'assets/c6-l.webp', alt: 'Hai bàn tay bắt tay', fade: 'x',
+    { title: 'Niềm tin',    img: 'assets/c6.webp', imgL: 'assets/c6-l.webp', alt: 'Hai bàn tay bắt tay',
       desc: 'Khi thật giả lẫn lộn, niềm tin giữa người với người trở thành điều dễ tổn thương nhất.',
       q: 'Làm sao để chúng ta vẫn tin nhau trong thế giới AI?', status: 'soon', date: '', url: '' },
   ],
