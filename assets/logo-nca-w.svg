@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 261.22 92.54">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-4, .cls-5 {
+        fill: #fff;
+      }
+
+      .cls-6 {
+        fill: #faaf40;
+      }
+
+      .cls-5 {
+        font-family: 'Open Sans', 'Inter', Arial, Helvetica, sans-serif;
+        font-size: 8.5px;
+        font-weight: 700;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="29.06" y1="52.21" x2="92.12" y2="52.21" gradientUnits="userSpaceOnUse">
+      <stop offset=".05" stop-color="#bcbec0"/>
+      <stop offset=".24" stop-color="#d4d6d7"/>
+      <stop offset=".53" stop-color="#f3f3f4"/>
+      <stop offset=".69" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="68.98" y1="42.56" x2="36.51" y2="-.26" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="23.04" y1="12.72" x2="23.04" y2="88.49" xlink:href="#linear-gradient"/>
+    <symbol id="Logo_-_White_Version" data-name="Logo - White Version" viewBox="0 0 260.09 92.14">
+      <g>
+        <g>
+          <polygon class="cls-6" points="46.06 24.75 49.25 34.55 59.55 34.55 51.21 40.61 54.4 50.41 46.06 44.35 37.73 50.41 40.91 40.61 32.58 34.55 42.88 34.55 46.06 24.75"/>
+          <g>
+            <path class="cls-3" d="M92.11,12.31c-4.56,14.84-14.53,28.06-29.04,36.43l-17.01,9.82-3.86-2.23-13.14-7.59c0,2.89.19,5.74.57,8.53,1.78,13.37,7.71,25.43,16.45,34.85,27.54-15.92,46.04-45.68,46.04-79.8h0S92.12,12.31,92.11,12.31Z"/>
+            <path class="cls-2" d="M46.06,0C29.27,0,13.54,4.48,0,12.31h0v.03c15.13-3.46,31.56-1.43,46.06,6.94l17.01,9.82v19.64c2.5-1.44,4.87-3.03,7.1-4.75,10.69-8.23,18.17-19.4,21.94-31.68C78.57,4.48,62.84,0,46.06,0Z"/>
+            <path class="cls-1" d="M29.06,48.74v-19.64l3.85-2.22,13.15-7.6c-2.5-1.45-5.06-2.7-7.67-3.77C25.92,10.37,12.52,9.47,0,12.34c.01,34.12,18.52,63.89,46.06,79.8l.02-.02C35.52,80.74,29.06,65.49,29.06,48.74Z"/>
+          </g>
+        </g>
+        <g>
+          <path class="cls-4" d="M181.08,35.33c-1.54,1.54-2.49,3.66-2.49,6.01,0,4.7,3.81,8.51,8.51,8.51h16.3l-7.97,14.17h-8.33c-6.26,0-11.94-2.54-16.04-6.64-4.1-4.11-6.64-9.77-6.64-16.04,0-12.52,10.15-22.67,22.68-22.67h33.84l-7.97,14.17h-25.87C184.75,32.84,182.62,33.79,181.08,35.33Z"/>
+          <g>
+            <rect class="cls-4" x="106.31" y="18.67" width="14.17" height="45.35"/>
+            <polygon class="cls-4" points="120.48 18.67 106.31 18.67 143.16 64.03 157.33 64.03 120.48 18.67"/>
+            <rect class="cls-4" x="143.16" y="18.67" width="14.17" height="45.35"/>
+          </g>
+          <g>
+            <polygon class="cls-4" points="250.06 49.85 231.5 49.85 223.53 64.03 250.06 64.03 250.06 49.85"/>
+            <path class="cls-4" d="M232.1,18.67h0c-1.53,0-2.95.83-3.7,2.17l-24.29,43.18h14.17l13.82-24.57,13.82,24.57h14.17l-24.3-43.18C235.04,19.5,233.63,18.67,232.1,18.67Z"/>
+          </g>
+        </g>
+        <text class="cls-5" transform="translate(106.46 76.15)"><tspan x="0" y="0">HIỆP HỘI AN NINH MẠNG QUỐC GIA</tspan></text>
+      </g>
+    </symbol>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <use width="260.09" height="92.14" xlink:href="#Logo_-_White_Version"/>
+  </g>
+</svg>
