@@ -25,6 +25,7 @@ window.NCA_DATA = {
     aboutArticle: '#',        // Bài "Về chiến dịch" đầy đủ trên trang bài viết (LadiPage)
     pressRelease: '#',        // File PDF thông cáo báo chí tọa đàm NCA
     vtvDigital: 'https://vtv.vn',
+    vietinbank: 'https://www.vietinbank.vn/', // Nút "Tìm hiểu" ở box thông tin VietinBank dưới hero
     dataPolicy: '#'           // Trang chính sách dữ liệu
   },
 
@@ -41,24 +42,24 @@ window.NCA_DATA = {
 
   /* ---------- 4. Sáu vùng xám AI (thẻ dẫn sang trang bài viết) ---------- */
   zones: [
-    { title: 'Thật / Giả',  img: 'assets/c1.webp', imgL: 'assets/c1-l.webp', alt: 'Hai mặt nạ, một thật một dạng lưới',
-      desc: 'Hình ảnh, giọng nói và video do AI tạo ra ngày càng khó phân biệt với thật.',
-      q: 'Bạn dựa vào đâu để tin một đoạn video là thật?', status: 'soon', date: '', url: '' },
+    { title: 'Thật hay giả?',  img: 'assets/c1.webp', imgL: 'assets/c1-l.webp', alt: 'Hai mặt nạ, một thật một dạng lưới',
+      desc: 'Hình ảnh, video, giọng nói có thể được tái tạo hoặc biến đổi đến mức khó phân biệt bằng cảm quan.',
+      q: 'Khi một video trông rất thật, bạn dựa vào đâu để kiểm chứng?', status: 'soon', date: '', url: '' },
     { title: 'Danh tính',   img: 'assets/c2.webp', imgL: 'assets/c2-l.webp', alt: 'Dấu vân tay',
-      desc: 'Khuôn mặt và giọng nói có thể bị sao chép để mạo danh từ chính những gì ta đăng tải.',
-      q: 'Ai đang nắm giữ khuôn mặt và giọng nói của bạn?', status: 'soon', date: '', url: '' },
+      desc: 'AI làm tăng khả năng mạo danh cá nhân, tổ chức, người thân hoặc người có ảnh hưởng.',
+      q: 'Khi gương mặt và giọng nói có thể bị sao chép, bạn xác minh thế nào?', status: 'soon', date: '', url: '' },
     { title: 'Dữ liệu',     img: 'assets/c3.webp', imgL: 'assets/c3-l.webp', alt: 'Khối dữ liệu',
-      desc: 'Mỗi câu lệnh, mỗi tấm ảnh gửi cho AI đều có thể trở thành dữ liệu của bên khác.',
-      q: 'Bạn đã đọc điều khoản trước khi tải ảnh lên ứng dụng AI?', status: 'soon', date: '', url: '' },
+      desc: 'Người dùng đưa ngày càng nhiều dữ liệu cá nhân, dữ liệu công việc và tài liệu nội bộ vào các công cụ AI.',
+      q: 'Bạn cần kiểm tra gì trước khi chia sẻ dữ liệu với AI?', status: 'soon', date: '', url: '' },
     { title: 'Trách nhiệm', img: 'assets/c4.webp', imgL: 'assets/c4-l.webp', alt: 'Cán cân',
-      desc: 'Khi AI đưa ra lời khuyên sai, ai chịu trách nhiệm vẫn chưa được trả lời rõ ràng.',
-      q: 'Người dùng, nhà phát triển hay nền tảng chịu trách nhiệm?', status: 'soon', date: '', url: '' },
+      desc: 'Nội dung do AI tạo có thể được sử dụng như sản phẩm của con người, làm mờ ranh giới về tác giả và trách nhiệm.',
+      q: 'Làm thế nào để "có trách nhiệm" khi sử dụng AI?', status: 'soon', date: '', url: '' },
     { title: 'Quyết định',  img: 'assets/c5.webp', imgL: 'assets/c5-l.webp', alt: 'Ngã rẽ hai hướng',
-      desc: 'AI đang tham gia chấm điểm, tuyển dụng và xét duyệt hồ sơ thay con người.',
-      q: 'Quyết định nào bạn không muốn giao cho máy?', status: 'soon', date: '', url: '' },
+      desc: 'AI được dùng để tham khảo hoặc ảnh hưởng tới những lựa chọn ngày càng quan trọng trong học tập, công việc và đời sống.',
+      q: 'Trước một quyết định quan trọng, bạn sẽ tham khảo AI đến đâu?', status: 'soon', date: '', url: '' },
     { title: 'Niềm tin',    img: 'assets/c6.webp', imgL: 'assets/c6-l.webp', alt: 'Hai bàn tay bắt tay',
-      desc: 'Khi thật giả lẫn lộn, niềm tin giữa người với người trở thành điều dễ tổn thương nhất.',
-      q: 'Làm sao để chúng ta vẫn tin nhau trong thế giới AI?', status: 'soon', date: '', url: '' },
+      desc: 'Sự xuất hiện của nội dung giả làm tăng chi phí xã hội của việc xác thực bởi “mắt thấy tai nghe” chưa chắc đã là sự thật.',
+      q: 'Khi một thông tin được nhiều người chia sẻ, bạn cần thêm căn cứ gì để tin?', status: 'soon', date: '', url: '' },
   ],
 
   /* ---------- 5. Tọa đàm phát động NCA ---------- */
@@ -81,7 +82,7 @@ window.NCA_DATA = {
         d: 'Những thông điệp chính của tọa đàm trong vài phút, phù hợp để xem nhanh và chia sẻ.', youtube: '', url: '' },
       { t: 'Phát biểu khai mạc', type: 'Phát biểu', img: 'assets/al1.webp', dur: 'Thời lượng đang cập nhật', zones: ['Mục tiêu chiến dịch'],
         d: 'Đại diện NCA phát biểu khai mạc, chia sẻ lý do khởi xướng chiến dịch và mục tiêu Giai đoạn 1.', youtube: '', url: '' },
-      { t: 'Thảo luận: Thật, giả và danh tính', type: 'Thảo luận', img: 'assets/dt2.webp', dur: 'Thời lượng đang cập nhật', zones: ['Thật / Giả', 'Danh tính'],
+      { t: 'Thảo luận: Thật, giả và danh tính', type: 'Thảo luận', img: 'assets/dt2.webp', dur: 'Thời lượng đang cập nhật', zones: ['Thật hay giả?', 'Danh tính'],
         d: 'Chuyên gia phân tích deepfake, giả giọng nói và cách người dùng tự kiểm chứng.', youtube: '', url: '' },
       { t: 'Thảo luận: Dữ liệu và trách nhiệm', type: 'Thảo luận', img: 'assets/dt1.webp', dur: 'Thời lượng đang cập nhật', zones: ['Dữ liệu', 'Trách nhiệm'],
         d: 'Dữ liệu cá nhân đi đâu khi dùng AI, và ai chịu trách nhiệm khi AI gây thiệt hại.', youtube: '', url: '' },
@@ -154,24 +155,24 @@ window.NCA_DATA = {
       desc: 'Experts in cybersecurity, law, technology and media name the risks AI poses in everyday life.'
     },
     zones: [
-      { title: 'Real / Fake', alt: 'Two masks, one real and one wireframe',
-        desc: 'AI-generated images, voices and videos are increasingly hard to tell from the real thing.',
-        q: 'What makes you trust that a video is real?' },
+      { title: 'Real or fake?', alt: 'Two masks, one real and one wireframe',
+        desc: 'Images, videos and voices can be recreated or altered until they are hard to tell apart by eye and ear.',
+        q: 'When a video looks completely real, what do you rely on to verify it?' },
       { title: 'Identity', alt: 'A fingerprint',
-        desc: 'Faces and voices can be copied for impersonation, straight from what we post.',
-        q: 'Who holds your face and your voice?' },
+        desc: 'AI makes it easier to impersonate individuals, organisations, relatives or influential people.',
+        q: 'When faces and voices can be copied, how do you verify who is who?' },
       { title: 'Data', alt: 'Blocks of data',
-        desc: 'Every prompt and every photo you give an AI can become someone else’s data.',
-        q: 'Did you read the terms before uploading photos to an AI app?' },
+        desc: 'People are putting more and more personal data, work data and internal documents into AI tools.',
+        q: 'What should you check before sharing data with AI?' },
       { title: 'Responsibility', alt: 'A balance scale',
-        desc: 'When AI gives the wrong advice, who is responsible is still unclear.',
-        q: 'Users, developers or platforms: who is responsible?' },
+        desc: 'AI-generated content can be passed off as human work, blurring the lines of authorship and responsibility.',
+        q: 'How do you use AI "responsibly"?' },
       { title: 'Decisions', alt: 'A fork in the road',
-        desc: 'AI now helps score, hire and review applications in place of people.',
-        q: 'Which decisions would you never hand to a machine?' },
+        desc: 'AI is used to inform or influence increasingly important choices in study, work and life.',
+        q: 'Before a major decision, how far would you rely on AI?' },
       { title: 'Trust', alt: 'Two hands shaking',
-        desc: 'When real and fake blur, trust between people becomes the most fragile thing of all.',
-        q: 'How do we keep trusting each other in the AI world?' }
+        desc: 'Fake content raises the social cost of verification, because “seeing and hearing” is no longer proof of truth.',
+        q: 'When information is widely shared, what more do you need before you believe it?' }
     ],
     speakers: [
       { name: 'Speaker name', role: 'Title, organisation' },
@@ -186,7 +187,7 @@ window.NCA_DATA = {
         d: 'The talk’s key messages in a few minutes, easy to watch and share.' },
       { t: 'Opening remarks', type: 'Remarks', dur: 'Duration to be updated', zones: ['Campaign goals'],
         d: 'NCA opens the talk and explains why it launched the campaign and what Phase 1 aims to do.' },
-      { t: 'Panel: real, fake and identity', type: 'Panel', dur: 'Duration to be updated', zones: ['Real / Fake', 'Identity'],
+      { t: 'Panel: real, fake and identity', type: 'Panel', dur: 'Duration to be updated', zones: ['Real or fake?', 'Identity'],
         d: 'Experts break down deepfakes and voice cloning, and how users can check for themselves.' },
       { t: 'Panel: data and responsibility', type: 'Panel', dur: 'Duration to be updated', zones: ['Data', 'Responsibility'],
         d: 'Where personal data goes when we use AI, and who is liable when AI causes harm.' },
