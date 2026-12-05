@@ -25,6 +25,7 @@ window.NCA_DATA = {
     aboutArticle: '#',        // Bài "Về chiến dịch" đầy đủ trên trang bài viết (LadiPage)
     pressRelease: '#',        // File PDF thông cáo báo chí tọa đàm NCA
     vtvDigital: 'https://vtv.vn',
+    vietinbankBanner: 'https://www.vietinbank.vn/ietinbank-ra-mat-ipay-phien-ban-6-0-tan-huong-nhip-song-so-51-html', // Banner VietinBank iPay cuối khối Đồng hành
     vietinbank: 'https://www.vietinbank.vn/', // Nút "Tìm hiểu" ở box thông tin VietinBank dưới hero
     dataPolicy: '#'           // Trang chính sách dữ liệu
   },
